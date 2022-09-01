@@ -1,4 +1,4 @@
-Welcome to the Cityworks Mobile Inbox Searches wiki!
+Cityworks Mobile Inbox Searches wiki!
 # Table of Contents
 1. [Topic Title](#Topic-Title)
 2. [Topic subtitle](#Topic-subtitle-1)
